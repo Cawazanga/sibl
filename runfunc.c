@@ -140,7 +140,7 @@ int runfunc(const char *bodyb) {
         } 
         else
             ifs = true;
-    }
+    } 
     if (strcmp(namefunc, "else") == 0) {
         char runbuf[1023];
         check(bodyb, '[', runbuf, ']');
